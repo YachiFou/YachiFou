@@ -4,7 +4,7 @@
   
   ..⊹₊ ˚‧︵‿₊୨୧₊‿︵‧ ˚ ₊⊹..
 
-![]( 20260712_193712.jpg)
+![]( 34c9b7edbd3f014bf99ef67dd6d64c66.jpg)
 
   .. ⊹₊ ˚‧︵‿₊୨୧₊‿︵‧ ˚ ₊⊹..
 
@@ -25,8 +25,6 @@ I don't dislike any particular couple, and I'd be happy to sit with your favorit
 ⋆. Don't insult me ​​or my friends.  
 
 ---
-
-![]( 34c9b7edbd3f014bf99ef67dd6d64c66.jpg)
 
  *Thanks for visiting my profile!* 
 
